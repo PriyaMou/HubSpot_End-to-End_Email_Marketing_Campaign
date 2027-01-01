@@ -152,7 +152,26 @@ The project was a certification exercise; live campaign performance statistics w
 
 ## 📷 Project Screenshots
 
-Screenshots can be found in the `screenshots` section below, showcasing email design, CRM configuration, audience segmentation, campaign previews and assessment completion.
+Screenshots can be found in this section below, showcasing email design, CRM configuration, audience segmentation, campaign previews and assessment completion.
+
+<img width="915" height="769" alt="v14" src="https://github.com/user-attachments/assets/cf47a71d-e479-481d-98ca-d2f3bd0147a4" />
+
+<img width="936" height="756" alt="Screenshot 2026-12-28 144613" src="https://github.com/user-attachments/assets/47ee5b3b-5f94-43ca-b49f-52f2f34cc935" />
+
+<img width="1910" height="837" alt="Screenshot 2026-12-28 145600" src="https://github.com/user-attachments/assets/b756681d-be97-47b0-9361-c9a07f8a2e46" />
+
+<img width="928" height="750" alt="Screenshot 2026-12-28 151541" src="https://github.com/user-attachments/assets/ac958b49-9c7b-42a9-b45f-427c741d8495" />
+
+<img width="733" height="699" alt="Screenshot 2026-12-28 191313" src="https://github.com/user-attachments/assets/c9f57237-1ca7-4b4f-8b85-c39f913a6910" />
+
+<img width="1721" height="882" alt="Screenshot 2026-12-28 194049" src="https://github.com/user-attachments/assets/44e3c7f8-10cc-4cc5-9015-7552a8cb0cd9" />
+
+
+
+
+
+
+
 
 ## 🎓 Certification
 

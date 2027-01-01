@@ -152,7 +152,7 @@ The project was a certification exercise; live campaign performance statistics w
 
 ## 📷 Project Screenshots
 
-Screenshots can be found in the `screenshots` folder, showcasing email design, CRM configuration, audience segmentation, campaign previews and assessment completion.
+Screenshots can be found in the `screenshots` section below, showcasing email design, CRM configuration, audience segmentation, campaign previews and assessment completion.
 
 ## 🎓 Certification
 

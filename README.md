@@ -180,13 +180,19 @@ Screenshots can be found in this section below, showcasing email design, CRM con
 
 <img width="873" height="722" alt="v25" src="https://github.com/user-attachments/assets/b3764374-38f6-4142-b680-16c0dd450cac" />
 
-* Uploading contacts in the CRM in .csv file
+* Uploading contacts in CRM using .csv format
 
 <img width="1731" height="903" alt="v26" src="https://github.com/user-attachments/assets/e6492e11-2447-4ec1-a03b-3971a2d4c993" />
 
+* Matching contact properties
+
 <img width="1913" height="924" alt="v27" src="https://github.com/user-attachments/assets/11921ada-c3fd-4032-ba45-edb25ec7e0d3" />
 
+* A sample contact
+
 <img width="1914" height="924" alt="v28" src="https://github.com/user-attachments/assets/346c6516-2cd1-4030-b148-0e626ede1f52" />
+
+* Setting a contact as 'Marketing Contact'
 
 <img width="729" height="704" alt="v29" src="https://github.com/user-attachments/assets/1a0926d2-6b99-4fa8-aa5d-686fe2369bee" />
 

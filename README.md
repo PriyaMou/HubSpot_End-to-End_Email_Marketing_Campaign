@@ -164,11 +164,15 @@ Screenshots can be found in this section below, showcasing email design, CRM con
 
 <img width="1910" height="837" alt="Screenshot 2026-12-28 145600" src="https://github.com/user-attachments/assets/b756681d-be97-47b0-9361-c9a07f8a2e46" />
 
-* Personalization
+* Personalization token
 
 <img width="928" height="750" alt="Screenshot 2026-12-28 151541" src="https://github.com/user-attachments/assets/ac958b49-9c7b-42a9-b45f-427c741d8495" />
 
+* Personalization by name
+
 <img width="733" height="699" alt="Screenshot 2026-12-28 191313" src="https://github.com/user-attachments/assets/c9f57237-1ca7-4b4f-8b85-c39f913a6910" />
+
+* Email Receipent
 
 <img width="1721" height="882" alt="Screenshot 2026-12-28 194049" src="https://github.com/user-attachments/assets/44e3c7f8-10cc-4cc5-9015-7552a8cb0cd9" />
 

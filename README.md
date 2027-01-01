@@ -176,7 +176,11 @@ Screenshots can be found in this section below, showcasing email design, CRM con
 
 <img width="1721" height="882" alt="Screenshot 2026-12-28 194049" src="https://github.com/user-attachments/assets/44e3c7f8-10cc-4cc5-9015-7552a8cb0cd9" />
 
+* Transfering Existing Contacts
+
 <img width="873" height="722" alt="v25" src="https://github.com/user-attachments/assets/b3764374-38f6-4142-b680-16c0dd450cac" />
+
+* Uploading contacts in the CRM in .csv file
 
 <img width="1731" height="903" alt="v26" src="https://github.com/user-attachments/assets/e6492e11-2447-4ec1-a03b-3971a2d4c993" />
 

@@ -166,16 +166,38 @@ Screenshots can be found in this section below, showcasing email design, CRM con
 
 <img width="1721" height="882" alt="Screenshot 2026-12-28 194049" src="https://github.com/user-attachments/assets/44e3c7f8-10cc-4cc5-9015-7552a8cb0cd9" />
 
+<img width="873" height="722" alt="v25" src="https://github.com/user-attachments/assets/b3764374-38f6-4142-b680-16c0dd450cac" />
 
+<img width="1731" height="903" alt="v26" src="https://github.com/user-attachments/assets/e6492e11-2447-4ec1-a03b-3971a2d4c993" />
 
+<img width="1913" height="924" alt="v27" src="https://github.com/user-attachments/assets/11921ada-c3fd-4032-ba45-edb25ec7e0d3" />
 
+<img width="1914" height="924" alt="v28" src="https://github.com/user-attachments/assets/346c6516-2cd1-4030-b148-0e626ede1f52" />
 
+<img width="729" height="704" alt="v29" src="https://github.com/user-attachments/assets/1a0926d2-6b99-4fa8-aa5d-686fe2369bee" />
+
+<img width="1913" height="838" alt="v31" src="https://github.com/user-attachments/assets/1e0f32b5-6ead-4c0a-8768-b3dbfef151ff" />
+
+<img width="1914" height="838" alt="v33" src="https://github.com/user-attachments/assets/ed2ed617-745a-4ed0-9006-3509fca8c062" />
+
+<img width="1914" height="834" alt="v34" src="https://github.com/user-attachments/assets/910d756d-6f71-4754-9bd0-6b77d921901a" />
+
+<img width="1914" height="837" alt="v35" src="https://github.com/user-attachments/assets/38cdd4db-a26f-4c53-ac48-9578b59a9d04" />
+
+<img width="1914" height="842" alt="v36" src="https://github.com/user-attachments/assets/e674ce82-5932-4a22-b831-d16679285431" />
+
+<img width="1914" height="920" alt="v37" src="https://github.com/user-attachments/assets/92ed3a86-2271-43ed-8fbe-f015bb6f5298" />
+
+<img width="1914" height="916" alt="v38" src="https://github.com/user-attachments/assets/9aa925a9-1885-41df-8951-8a0301aa9846" />
 
 
 
 ## 🎓 Certification
 
 HubSpot Academy – Email Marketing Software Certification
+
+<img width="1140" height="880" alt="Hubspot_Email_marketing_certification" src="https://github.com/user-attachments/assets/91075f15-210b-4d4a-a557-9d320252f76c" />
+
 
 ## 👩‍💻 Author
 
